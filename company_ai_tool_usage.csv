@@ -1,0 +1,17 @@
+Employee Role,Department,AI Tool Used,Purpose of Use,Frequency,Pain Points,Suggested Improvements
+HR Manager,HR,ChatGPT,"Drafting job descriptions, policy writing",Daily,Generic content,Industry-specific templates
+Recruiter,HR,LinkedIn Talent Insights,"Screening candidates, skill matching",Daily,Limited ATS integration,Better ATS integration
+HR Executive,HR,HireVue AI,Video interview analysis,Weekly,Bias concerns,Transparent scoring
+Data Analyst,Analytics,Python ML Models,"Forecasting, reports",Daily,Preprocessing time,Automated data cleaning
+Marketing Manager,Marketing,Jasper AI,Content creation,Daily,Tone inconsistency,Brand-tone model
+Social Media Executive,Marketing,Canva AI,Auto-design social posts,Daily,Limited edits,More design control
+Sales Manager,Sales,Salesforce Einstein,"Lead scoring, forecasting",Daily,Prediction inaccuracy,Better forecasting
+Sales Executive,Sales,Gong AI,Call analysis,Weekly,Accent misinterpretation,Multilingual support
+Customer Support Agent,Support,Zendesk AI,Auto-responses,Daily,Robotic replies,Natural tone
+Product Manager,Product,Notion AI,"Feature writing, documentation",Weekly,Repetitiveness,Better idea generation
+Operations Head,Operations,UiPath,Process automation,Weekly,Setup complexity,Simplified onboarding
+Finance Analyst,Finance,Power BI + Copilot,Financial summaries,Daily,Slow on large data,Performance optimization
+CFO,Finance,Excel Copilot,"Forecasting, variance analysis",Weekly,Manual corrections,Better formula accuracy
+IT Support Engineer,IT,MS Copilot,Troubleshooting commands,Daily,Ambiguous suggestions,More context-aware
+Cybersecurity Analyst,Security,SIEM AI,Threat detection,Daily,False positives,Improved anomaly detection
+CEO,Leadership,ChatGPT Enterprise,Strategic summaries,Weekly,Needs business context,Company-trained model
